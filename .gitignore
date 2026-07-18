@@ -65,3 +65,9 @@ data/*.json
 # Project outputs
 outputs/
 .kaggle-outputs/
+
+# Node.js
+node_modules/
+backend/dist/
+frontend/dist/
+
